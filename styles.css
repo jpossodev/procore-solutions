@@ -1,0 +1,116 @@
+:root {
+  --bg:#ffffff;      /* background is now white */
+  --fg:#000000;      /* text is now black */
+  --muted:#555555;   /* softer gray for muted text so it shows on white */
+  --panel:#f9f9f9;   /* light gray for panels/cards */
+  --border:#cccccc;  /* light border to separate elements */
+  --navy:#0C1A3B; 
+  --red:#E53935; 
+  --brand:#E53935; 
+  --white:#fff;
+}
+
+*{box-sizing:border-box}
+html,body{
+  margin:0;
+  background:var(--bg);
+  color:var(--fg);
+  font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+
+a{color:var(--fg);text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:1120px;margin:auto;padding:24px}
+
+
+/* Topbar */
+.topbar{position:sticky;top:0;z-index:10;background:#0e1330;border-bottom:1px solid var(--border);display:flex;justify-content:center;gap:14px;padding:8px 12px}
+.topbar a{font-weight:600}
+.topbar-btn{border:1px solid var(--border);padding:6px 10px;border-radius:10px}
+
+/* Header */
+.header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{height:46px;width:auto}
+.nav{display:flex;gap:14px;flex-wrap:wrap}
+
+/* Buttons */
+.btn{border:1px solid var(--border);background:var(--panel);padding:10px 14px;border-radius:10px;cursor:pointer;transition:all 0.2s ease}
+.btn.primary{background:var(--brand);color:var(--white);border-color:transparent}
+.btn.primary:hover{background:#c62828} /* darker red hover */
+.btn.small{padding:6px 10px}
+
+/* Hero two-column */
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:start}
+@media (max-width:950px){.hero{grid-template-columns:1fr}}
+.sub{color:var(--muted)}
+.trust{list-style:none;padding:0;margin:12px 0;display:flex;gap:12px;flex-wrap:wrap}
+.hero-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.badge{border:1px solid var(--border);background:var(--panel);padding:6px 10px;border-radius:999px}
+
+/* Lead form */
+.lead-form {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+  position: sticky;
+  top: 64px;
+}
+.lead-form h3 {
+  margin: 0 0 6px;
+}
+.lead-form label {
+  display: block;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.lead-form input,
+.lead-form textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--navy);  /* navy border */
+  background: #fff;               /* white background */
+  color: #000;                    /* black text */
+  font-weight: 500;
+}
+.lead-form input::placeholder,
+.lead-form textarea::placeholder {
+  color: #666; /* gray placeholder for readability */
+}
+.muted{color:var(--muted)}
+.muted.sm{font-size:.9rem}
+
+/* Sections/cards */
+.section{padding:32px 0}
+.grid{display:grid;gap:16px}
+.grid.cards{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:16px}
+
+/* Financing banner */
+.finance-box{display:flex;gap:12px;align-items:center;justify-content:space-between;background:linear-gradient(135deg,var(--navy),#162a60);border:1px solid #1f2f6e;padding:16px 20px;border-radius:14px}
+.finance-box strong{color:#fff}
+.finance-box span{color:#d9defc}
+.btn.white{background:#fff;color:#0e1330;border-color:#fff}
+.btn.white:hover{background:#f0f0f0}
+
+/* Quotes */
+.quotes{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.quote{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:16px}
+.quote span{display:block;color:var(--muted);margin-top:8px}
+
+/* FAQ */
+.faq details{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:12px 14px}
+.faq details+details{margin-top:12px}
+.faq summary{cursor:pointer;font-weight:600}
+
+/* Gallery */
+.gallery{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.gallery img{height:160px;object-fit:cover;border-radius:12px;border:1px solid var(--border)}
+
+/* Footer */
+.footer{border-top:1px solid var(--border);margin-top:36px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.hidden{display:none}
